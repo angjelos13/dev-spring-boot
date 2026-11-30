@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="13b6aea8-eab0-4d84-99eb-f3248d3334db" name="Changes" comment="jpa oneToOne &amp; oneToMany methods, part 1">
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/java/com/luv2code/cruddemo/CruddemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/java/com/luv2code/cruddemo/dao/AppDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/java/com/luv2code/cruddemo/dao/AppDAOImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/java/com/luv2code/cruddemo/entity/Course.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/java/com/luv2code/cruddemo/entity/Instructor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/java/com/luv2code/cruddemo/entity/InstructorDetail.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03-jpa-one-to-one-to-many/src/test/java/com/luv2code/cruddemo/CruddemoApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/CruddemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/dao/AppDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/dao/AppDAOImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/entity/Course.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/entity/Instructor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/entity/InstructorDetail.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/luv2code/cruddemo/entity/Review.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/luv2code/cruddemo/CruddemoApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="848385c8-e4f6-4851-a194-f96940cf9fbe" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.4611246963340483E-94" />
+      <entry key="MS500" value="2.0316245362946855E-19" />
+      <entry key="S2" value="2.1230683229342746E-5" />
+      <entry key="S5" value="0.013803895321727754" />
+      <entry key="S10" value="0.16003343691020377" />
+      <entry key="S30" value="1.9443623592311479" />
+      <entry key="S60" value="4.815730699378527" />
+      <entry key="M2" value="8.64791187838945" />
+      <entry key="M5" value="14.015590494868666" />
+      <entry key="M10" value="20.813769201464453" />
+      <entry key="M15" value="26.679814501545348" />
+      <entry key="M30" value="41.824442501788674" />
+      <entry key="H1" value="79.46942263939584" />
+      <entry key="H2" value="156.7082297542192" />
+      <entry key="H4" value="253.39359558597934" />
+      <entry key="D1" value="409.06849582732116" />
+      <entry key="W1" value="447.21586172843195" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000013" />
+      <entry key="S2" value="1.000252492642195" />
+      <entry key="S5" value="1.0593683618717065" />
+      <entry key="S10" value="1.4543089427538292" />
+      <entry key="S30" value="3.3825791298620236" />
+      <entry key="S60" value="5.654167314209574" />
+      <entry key="M2" value="8.833979359512306" />
+      <entry key="M5" value="13.32921435122122" />
+      <entry key="M10" value="18.87348359388695" />
+      <entry key="M15" value="23.93839866306626" />
+      <entry key="M30" value="38.75633271588945" />
+      <entry key="H1" value="79.59299217894545" />
+      <entry key="H2" value="163.121674036368" />
+      <entry key="H4" value="264.66592889949305" />
+      <entry key="D1" value="423.12206103498863" />
+      <entry key="W1" value="461.2446783884624" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0021225290283712066" />
+      <entry key="MS500" value="0.2919918486532801" />
+      <entry key="S2" value="0.7352907323602373" />
+      <entry key="S5" value="0.9414752783681907" />
+      <entry key="S10" value="1.4768232547349622" />
+      <entry key="S30" value="5.162063110854163" />
+      <entry key="S60" value="10.325840673111797" />
+      <entry key="M2" value="17.371444081067434" />
+      <entry key="M5" value="27.280335529258615" />
+      <entry key="M10" value="39.64312951888689" />
+      <entry key="M15" value="50.58147748026787" />
+      <entry key="M30" value="80.55199296126327" />
+      <entry key="H1" value="159.0337683387648" />
+      <entry key="H2" value="319.8004591756641" />
+      <entry key="H4" value="518.035417699157" />
+      <entry key="D1" value="832.1840724698732" />
+      <entry key="W1" value="908.4595286503225" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MhCWsClJatgyEhCZzEJgN34bso" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.CruddemoApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="CruddemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="cruddemo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.luv2code.cruddemo.CruddemoApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.luv2code.cruddemo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.CruddemoApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="13b6aea8-eab0-4d84-99eb-f3248d3334db" name="Changes" comment="" />
+      <created>1795793446555</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795793446555</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="jpa advanced mappings starter" />
+    <MESSAGE value="jpa oneToOne &amp; oneToMany methods, part 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="jpa oneToOne &amp; oneToMany methods, part 1" />
+  </component>
+</project>
